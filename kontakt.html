@@ -51,7 +51,7 @@
         <p>Wir freuen uns von Ihnen zu hören! Füllen Sie das Formular aus – wir melden uns so schnell wie möglich.</p>
       </div>
 
-      <form class="contact-form" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+      <form class="contact-form" id="contactForm">
         <div class="cf-row cf-row--2">
           <div class="cf-field">
             <label for="cf-first">Vorname <span class="cf-req">*</span></label>
@@ -89,7 +89,7 @@
           </div>
         </div>
         <button type="submit" class="btn btn-primary">Nachricht senden</button>
-        <p class="cf-note">Mit dem Absenden stimmen Sie zu, dass wir Ihre Daten zur Bearbeitung Ihrer Anfrage verwenden.</p>
+        <p class="cf-note">Beim Absenden öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an info@openehr.de. Mit dem Absenden stimmen Sie zu, dass wir Ihre Daten zur Bearbeitung Ihrer Anfrage verwenden.</p>
       </form>
 
     </div>
@@ -154,5 +154,20 @@
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script>
+  // The browser's built-in validation runs first: submit only fires once all required fields are filled.
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var first   = document.getElementById('cf-first').value.trim();
+    var last    = document.getElementById('cf-last').value.trim();
+    var email   = document.getElementById('cf-email').value.trim();
+    var topic   = document.getElementById('cf-topic').value;
+    var message = document.getElementById('cf-message').value.trim();
+    if (!first || !last || !email || !topic || !message) return;
+    var subject = 'Kontaktanfrage: ' + topic;
+    var body = message + '\n\n--\nName: ' + first + ' ' + last + '\nE-Mail: ' + email;
+    window.location.href = 'mailto:info@openehr.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+</script>
 </body>
 </html>
