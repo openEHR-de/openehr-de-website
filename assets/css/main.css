@@ -1,6 +1,11 @@
 /* ============================================================
    openEHR Deutschland – Main Stylesheet
-   Colors: Blue #3A8FB5 | Orange #E8821A | Gray #4A4A4A
+   Colors follow openehr.org, adjusted where needed for WCAG 2.2 AA
+   (4.5:1 for normal text). The openEHR orange is never used as text
+   color on light backgrounds (2.4:1 fails even for large text): use it
+   as a surface with dark text (5.7:1), as a decorative accent, or as
+   text on dark backgrounds only (5.7:1 on the footer). --blue-brand is
+   for decoration and large text only.
    ============================================================ */
 
 /* ── Fonts ─────────────────────────────────────────────────────
@@ -24,17 +29,18 @@
 }
 
 :root {
-  --blue:       #3A8FB5;
-  --blue-dark:  #2B6F8F;
-  --blue-light: #EBF5FA;
-  --orange:     #E8821A;
-  --orange-dark:#C06A10;
-  --gray-dark:  #2D2D2D;
-  --gray:       #4A4A4A;
-  --gray-mid:   #7A7A7A;
-  --gray-light: #F4F6F8;
-  --white:      #FFFFFF;
-  --border:     #DDE4EA;
+  --blue:        #1A6A87; /* openehr.org dark blue: links, buttons, text (6.1:1 on white) */
+  --blue-dark:   #14303B; /* openehr.org navy: hover states */
+  --blue-brand:  #258BB0; /* openehr.org brand blue: decoration and large text only (3.9:1) */
+  --blue-light:  #EDF3F5; /* openehr.org light background */
+  --orange:      #FF861C; /* openehr.org brand orange: surfaces, accents, text on dark only */
+  --orange-light:#FF9A40; /* hover for orange surfaces */
+  --gray-dark:   #2D2D2D;
+  --gray:        #4A4A4A;
+  --gray-mid:    #666666; /* 5.7:1 on white */
+  --gray-light:  #F4F6F8;
+  --white:       #FFFFFF;
+  --border:      #D9DFE2; /* openehr.org */
   --font:       'Inter', system-ui, -apple-system, sans-serif;
   --radius:     8px;
   --shadow:     0 2px 12px rgba(0,0,0,0.08);
@@ -138,8 +144,18 @@ p:last-child { margin-bottom: 0; }
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--orange);
+  color: var(--gray-dark);
   margin-bottom: 12px;
+}
+.section-label::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 3px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: var(--orange);
+  border-radius: 2px;
 }
 
 /* ── Buttons ────────────────────────────────────────────────── */
@@ -166,7 +182,7 @@ p:last-child { margin-bottom: 0; }
   border-color: var(--blue-dark);
   color: var(--white);
   transform: translateY(-1px);
-  box-shadow: 0 4px 16px rgba(58,143,181,0.35);
+  box-shadow: 0 4px 16px rgba(26,106,135,0.35);
 }
 .btn-outline {
   background: transparent;
@@ -180,13 +196,13 @@ p:last-child { margin-bottom: 0; }
 }
 .btn-orange {
   background: var(--orange);
-  color: var(--white);
+  color: var(--blue-dark); /* navy on openEHR orange: 5.7:1 */
   border-color: var(--orange);
 }
 .btn-orange:hover {
-  background: var(--orange-dark);
-  border-color: var(--orange-dark);
-  color: var(--white);
+  background: var(--orange-light);
+  border-color: var(--orange-light);
+  color: var(--blue-dark);
   transform: translateY(-1px);
 }
 
@@ -264,8 +280,7 @@ p:last-child { margin-bottom: 0; }
   margin-bottom: 20px;
   color: var(--gray-dark);
 }
-.hero-text h1 .accent-blue { color: var(--blue); }
-.hero-text h1 .accent-orange { color: var(--orange); }
+.hero-text h1 .accent-blue { color: var(--blue-brand); } /* large text: 3:1 suffices */
 .hero-text p {
   font-size: 1.1rem;
   line-height: 1.75;
@@ -335,7 +350,7 @@ p:last-child { margin-bottom: 0; }
 .member-cat:hover {
   color: var(--blue);
   border-color: var(--blue);
-  box-shadow: 0 4px 20px rgba(58,143,181,0.15);
+  box-shadow: 0 4px 20px rgba(26,106,135,0.15);
   transform: translateY(-2px);
 }
 .member-cat-icon {
@@ -450,7 +465,7 @@ p:last-child { margin-bottom: 0; }
 }
 .getstarted-card:hover .card-icon {
   background: var(--blue);
-  box-shadow: 0 4px 16px rgba(58,143,181,0.35);
+  box-shadow: 0 4px 16px rgba(26,106,135,0.35);
 }
 .getstarted-card h3 {
   font-size: 1.3rem;
@@ -897,13 +912,17 @@ p:last-child { margin-bottom: 0; }
 .board-photo { object-fit: cover; }
 .board-card h3 { margin-bottom: 6px; }
 .board-role {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 0.8rem;
+  display: inline-block;
+  align-self: center; /* card is a flex column */
+  margin-bottom: 8px;
+  padding: 3px 12px;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--orange);
+  color: var(--blue-dark);
+  background: var(--orange);
+  border-radius: 999px;
 }
 .board-term { display: block; margin-bottom: 16px; font-size: 0.85rem; color: var(--gray-mid); }
 .board-card p { font-size: 0.92rem; color: var(--gray); margin: 0; text-align: left; }
@@ -932,7 +951,7 @@ p:last-child { margin-bottom: 0; }
 .cf-row--2 .cf-field { flex: 1; }
 .cf-field { display: flex; flex-direction: column; gap: 6px; }
 .cf-field label { font-size: 0.9rem; font-weight: 600; color: var(--dark); }
-.cf-req { color: var(--orange); }
+.cf-req { color: var(--gray-dark); font-weight: 700; }
 .cf-field input,
 .cf-field select,
 .cf-field textarea {
@@ -948,7 +967,7 @@ p:last-child { margin-bottom: 0; }
 }
 .cf-field input:focus,
 .cf-field select:focus,
-.cf-field textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(58,143,181,0.12); }
+.cf-field textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(26,106,135,0.12); }
 .cf-field textarea { resize: vertical; }
 .cf-note { font-size: 0.8rem; color: var(--gray); margin: 0; }
 @media (max-width: 900px) {
@@ -967,9 +986,9 @@ p:last-child { margin-bottom: 0; }
   gap: 48px;
   align-items: center;
 }
-.newsletter-text .section-label { color: var(--orange); }
+.newsletter-text .section-label { color: rgba(255,255,255,0.85); }
 .newsletter-text h2 { color: var(--white); margin-bottom: 12px; }
-.newsletter-text p { color: rgba(255,255,255,0.7); max-width: 480px; }
+.newsletter-text p { color: rgba(255,255,255,0.85); max-width: 480px; }
 .newsletter-form { display: flex; flex-direction: column; gap: 12px; min-width: 340px; }
 .newsletter-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .newsletter-fields input[type="email"] { grid-column: 1 / -1; }
@@ -984,9 +1003,9 @@ p:last-child { margin-bottom: 0; }
   outline: none;
   transition: border-color var(--transition);
 }
-.newsletter-fields input::placeholder { color: rgba(255,255,255,0.4); }
+.newsletter-fields input::placeholder { color: rgba(255,255,255,0.85); }
 .newsletter-fields input:focus { border-color: var(--orange); }
-.newsletter-hint { font-size: 0.82rem; color: rgba(255,255,255,0.35); margin: 0; }
+.newsletter-hint { font-size: 0.82rem; color: rgba(255,255,255,0.85); margin: 0; }
 @media (max-width: 768px) {
   .newsletter-inner { grid-template-columns: 1fr; gap: 28px; }
   .newsletter-form { min-width: 0; }
@@ -1008,7 +1027,7 @@ p:last-child { margin-bottom: 0; }
 /* Transparent logo has dark-gray text, so give it a white plate on the dark footer */
 .footer-logo { height: 52px; width: auto; margin-bottom: 16px; background: var(--white); padding: 8px 12px; border-radius: var(--radius); }
 .footer-tagline { font-size: 0.9rem; line-height: 1.6; color: rgba(255,255,255,0.6); }
-.site-footer h4, .site-footer .footer-heading { color: rgba(255,255,255,0.5); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
+.site-footer h4, .site-footer .footer-heading { color: var(--orange); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
 .site-footer ul li { margin-bottom: 8px; }
 .site-footer ul a { color: rgba(255,255,255,0.75); font-size: 0.9rem; transition: color var(--transition); }
 .site-footer ul a:hover { color: var(--white); }
@@ -1019,8 +1038,8 @@ p:last-child { margin-bottom: 0; }
   padding: 16px 0;
   background: rgba(0,0,0,0.2);
 }
-.footer-bottom p { font-size: 0.82rem; color: rgba(255,255,255,0.45); margin: 0; text-align: center; }
-.footer-bottom a { color: rgba(255,255,255,0.55); }
+.footer-bottom p { font-size: 0.82rem; color: rgba(255,255,255,0.6); margin: 0; text-align: center; }
+.footer-bottom a { color: rgba(255,255,255,0.7); }
 
 /* ── Responsive ─────────────────────────────────────────────── */
 @media (max-width: 900px) {
