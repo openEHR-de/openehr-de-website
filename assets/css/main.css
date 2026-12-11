@@ -861,7 +861,8 @@ p:last-child { margin-bottom: 0; }
   padding-bottom: 40px;
   border-bottom: 1px solid rgba(255,255,255,0.1);
 }
-.footer-logo { height: 40px; width: auto; margin-bottom: 16px; opacity: 0.9; }
+/* Transparent logo has dark-gray text, so give it a white plate on the dark footer */
+.footer-logo { height: 52px; width: auto; margin-bottom: 16px; background: var(--white); padding: 8px 12px; border-radius: var(--radius); }
 .footer-tagline { font-size: 0.9rem; line-height: 1.6; color: rgba(255,255,255,0.6); }
 .site-footer h4 { color: rgba(255,255,255,0.5); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
 .site-footer ul li { margin-bottom: 8px; }
