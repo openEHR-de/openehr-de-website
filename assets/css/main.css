@@ -129,7 +129,15 @@ ul { list-style: none; }
    They take their size from the font-size and their color from the
    text color of the surrounding element. */
 .icon { width: 1em; height: 1em; flex-shrink: 0; }
-.goal-icon, .feat-icon, .member-cat-icon, .card-icon, .apply-icon, .contact-option-icon { color: var(--blue); }
+/* Icon badges: navy icon on an openEHR-orange circle (5.7:1). Round, flat and
+   unchanged on hover, so they don't read as buttons (buttons are rectangles). */
+.goal-icon, .feat-icon, .member-cat-icon, .card-icon, .apply-icon, .contact-option-icon {
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--blue-dark);
+}
+:is(.goal-icon, .feat-icon, .member-cat-icon, .card-icon, .apply-icon, .contact-option-icon) .icon { stroke-width: 1.75; }
 .member-jump .icon { margin-right: 6px; vertical-align: -0.15em; }
 
 /* ── Typography ────────────────────────────────────────────── */
@@ -361,13 +369,7 @@ p:last-child { margin-bottom: 0; }
   box-shadow: 0 4px 20px rgba(26,106,135,0.15);
   transform: translateY(-2px);
 }
-.member-cat-icon {
-  width: 52px; height: 52px;
-  background: var(--blue-light);
-  border-radius: 12px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.5rem;
-}
+.member-cat-icon { width: 56px; height: 56px; font-size: 28px; }
 .members-actions { text-align: center; margin-top: 36px; }
 
 @media (max-width: 900px) {
@@ -407,17 +409,7 @@ p:last-child { margin-bottom: 0; }
   box-shadow: var(--shadow-md);
   border-color: var(--blue);
 }
-.goal-icon {
-  width: 44px;
-  height: 44px;
-  background: var(--blue-light);
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 14px;
-  font-size: 1.4rem;
-}
+.goal-icon { width: 52px; height: 52px; font-size: 26px; margin-bottom: 14px; }
 .goal-card h3 { font-size: 1rem; margin-bottom: 8px; }
 .goal-card p { font-size: 0.9rem; margin: 0; }
 
@@ -458,24 +450,7 @@ p:last-child { margin-bottom: 0; }
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
 }
-.getstarted-card .card-icon {
-  width: 56px;
-  height: 56px;
-  background: var(--white);
-  border-radius: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.8rem;
-  margin-bottom: 20px;
-  box-shadow: var(--shadow);
-  transition: all var(--transition);
-}
-.getstarted-card:hover .card-icon {
-  background: var(--blue);
-  color: var(--white);
-  box-shadow: 0 4px 16px rgba(26,106,135,0.35);
-}
+.getstarted-card .card-icon { width: 60px; height: 60px; font-size: 30px; margin-bottom: 20px; }
 .getstarted-card h3 {
   font-size: 1.3rem;
   margin-bottom: 10px;
@@ -555,13 +530,7 @@ p:last-child { margin-bottom: 0; }
   padding: 20px;
   box-shadow: var(--shadow);
 }
-.feat-icon {
-  width: 44px; height: 44px;
-  background: var(--blue-light);
-  border-radius: 10px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.3rem; flex-shrink: 0;
-}
+.feat-icon { width: 48px; height: 48px; font-size: 24px; }
 .feat-photo { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
 .feat-item h3 { font-size: 1rem; margin-bottom: 4px; color: var(--gray-dark); }
 .feat-item p  { font-size: 0.88rem; margin: 0; }
@@ -727,10 +696,7 @@ p:last-child { margin-bottom: 0; }
   background: rgba(255,255,255,0.25);
   transform: translateY(-2px);
 }
-.contact-option-icon {
-  font-size: 1.6rem;
-  flex-shrink: 0;
-}
+.contact-option-icon { width: 44px; height: 44px; font-size: 22px; }
 .contact-option strong {
   display: block;
   color: var(--white);
@@ -738,11 +704,11 @@ p:last-child { margin-bottom: 0; }
   margin-bottom: 2px;
 }
 .contact-option span {
-  color: rgba(255,255,255,0.75);
+  color: rgba(255,255,255,0.85);
   font-size: 0.85rem;
 }
 .contact-option-divider {
-  color: rgba(255,255,255,0.5);
+  color: rgba(255,255,255,0.85);
   font-size: 0.9rem;
   font-weight: 500;
 }
@@ -818,7 +784,7 @@ p:last-child { margin-bottom: 0; }
   border-radius: var(--radius);
   padding: 36px 24px;
 }
-.apply-icon { font-size: 2.5rem; margin-bottom: 16px; }
+.apply-icon { width: 72px; height: 72px; font-size: 36px; margin: 0 auto 16px; }
 .btn-lg { padding: 18px 36px; font-size: 1.1rem; }
 .apply-note { font-size: 0.85rem; color: var(--gray); margin: 12px 0 0; }
 
