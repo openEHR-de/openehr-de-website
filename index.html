@@ -243,10 +243,7 @@
     var last  = document.getElementById('nl-last').value.trim();
     var email = document.getElementById('nl-email').value.trim();
     if (!first || !last || !email) return;
-    var body = 'Bitte nehmen Sie mich in den Newsletter-Verteiler auf.
-
-Name: ' + first + ' ' + last + '
-E-Mail: ' + email;
+    var body = 'Bitte nehmen Sie mich in den Newsletter-Verteiler auf.\n\nName: ' + first + ' ' + last + '\nE-Mail: ' + email;
     window.location.href = 'mailto:newsletter@openehr.de?subject=Newsletter%20Anmeldung&body=' + encodeURIComponent(body);
   });
 </script>
