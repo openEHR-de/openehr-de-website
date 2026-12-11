@@ -1039,6 +1039,7 @@ p:last-child { margin-bottom: 0; }
 .footer-tagline { font-size: 0.9rem; line-height: 1.6; color: rgba(255,255,255,0.6); }
 .site-footer h4, .site-footer .footer-heading { color: var(--orange); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
 .site-footer ul li { margin-bottom: 8px; }
+.site-footer ul li.footer-sub { padding-left: 14px; } /* sub-page under the item above, as in the header nav */
 .site-footer ul a { color: rgba(255,255,255,0.75); font-size: 0.9rem; transition: color var(--transition); }
 .site-footer ul a:hover { color: var(--white); }
 .site-footer p { color: rgba(255,255,255,0.75); font-size: 0.9rem; }
