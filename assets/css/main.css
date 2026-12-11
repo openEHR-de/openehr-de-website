@@ -380,7 +380,7 @@ p:last-child { margin-bottom: 0; }
 /* ── Affiliate Goals ────────────────────────────────────────── */
 .goals-section {
   padding: 80px 0;
-  background: linear-gradient(135deg, var(--gray-light) 0%, var(--blue-light) 100%);
+  background: var(--white);
 }
 .goals-inner {
   display: grid;
@@ -417,7 +417,7 @@ p:last-child { margin-bottom: 0; }
 /* ── Getting Started ────────────────────────────────────────── */
 .getstarted-section {
   padding: 80px 0;
-  background: var(--white);
+  background: var(--gray-light);
 }
 .getstarted-section .section-header {
   text-align: center;
@@ -438,7 +438,7 @@ p:last-child { margin-bottom: 0; }
 }
 .getstarted-card {
   display: block;
-  background: var(--gray-light);
+  background: var(--white);
   border-radius: 14px;
   padding: 40px 36px;
   border: 2px solid var(--border);
