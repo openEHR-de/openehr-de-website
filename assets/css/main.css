@@ -935,6 +935,7 @@ p:last-child { margin-bottom: 0; }
 }
 .board-term { display: block; margin-bottom: 16px; font-size: 0.85rem; color: var(--gray-mid); }
 .board-card p { font-size: 0.92rem; color: var(--gray); margin: 0; text-align: left; }
+.board-card p + p { margin-top: 12px; }
 .board-card p.board-pending { text-align: center; font-style: italic; }
 .board-links { display: flex; justify-content: center; gap: 16px; margin-top: auto; padding-top: 18px; } /* pinned to card bottom */
 .board-links a { font-size: 0.85rem; font-weight: 600; }
