@@ -44,37 +44,6 @@
     </div>
   </section>
 
-  <!-- Plattformen – weiß -->
-  <section class="content-section bg-white">
-    <div class="container">
-      <div class="section-intro">
-        <span class="section-label">Ökosystem</span>
-        <h2>Verfügbare Plattformen</h2>
-        <p>Open-Source- und kommerzielle Plattformen implementieren den openEHR-Standard vollständig.</p>
-      </div>
-      <div class="card-grid-3">
-        <a class="info-card" href="https://github.com/ehrbase/ehrbase" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
-          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></svg></div>
-          <h3>EHRbase <span style="font-size:0.75rem; font-weight:500; color:var(--gray-mid);">Open Source</span></h3>
-          <p>Java-basierte Open-Source-Implementierung. REST API, AQL-Support, Docker-ready.</p>
-          <span class="card-link" style="margin-top:8px; display:block;">github.com/ehrbase →</span>
-        </a>
-        <a class="info-card" href="https://www.better.care/de/die-better-plattform/" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
-          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg></div>
-          <h3>Better Platform</h3>
-          <p>Kommerzielle openEHR-Plattform mit kostenloser Testumgebung.</p>
-          <span class="card-link">better.care →</span>
-        </a>
-        <a class="info-card" href="https://tools.openehr.org/designer/" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
-          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" /><path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" /><path d="m3 3 6.586 6.586" /><circle cx="11" cy="11" r="2" /></svg></div>
-          <h3>Archetype Designer</h3>
-          <p>Webbasiertes Tool zur Erstellung und Verwaltung von Archetypen und Templates.</p>
-          <span class="card-link">tools.openehr.org →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
   <!-- Architektur – blau-hell -->
   <section class="content-section bg-blue-light">
     <div class="container content-2col">
@@ -115,6 +84,50 @@
         <li>AQL-Abfragen ausführen</li>
         <li>Demografische Daten verwalten</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- Plattformen und Werkzeuge – weiß. Neutral halten: gleich aufgebaute sachliche Texte, keine Werbeaussagen (siehe Pflegehinweise in mitglieder.html) -->
+  <section class="content-section bg-white">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Ökosystem</span>
+        <h2>Plattformen und Werkzeuge – eine Auswahl</h2>
+        <p>Rund um openEHR gibt es zahlreiche Open-Source- und kommerzielle Plattformen, Werkzeuge und Dienstleister. Hier stellen wir nur eine kleine Auswahl einiger wichtiger Tools vor, ohne Wertung oder Empfehlung. Einen umfassenden Überblick bietet das <a href="https://openehr.org/build-on-openehr/directory/" target="_blank" rel="noopener">Verzeichnis von openEHR International</a>.</p>
+      </div>
+      <div class="card-grid-2">
+        <a class="info-card" href="https://github.com/ehrbase/ehrbase" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
+          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></svg></div>
+          <h3>EHRbase</h3>
+          <p class="info-card-kind">Open Source</p>
+          <p>Open-Source-Implementierung eines openEHR-Datenspeichers (CDR) in Java, mit REST API und AQL.</p>
+          <span class="card-link">github.com/ehrbase →</span>
+        </a>
+        <a class="info-card" href="https://www.better.care/de/die-better-plattform/" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
+          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg></div>
+          <h3>Better Platform</h3>
+          <p class="info-card-kind">Kommerziell</p>
+          <p>Kommerzielle Implementierung eines openEHR-Datenspeichers (CDR) mit REST API und AQL.</p>
+          <span class="card-link">better.care →</span>
+        </a>
+        <a class="info-card" href="https://tools.openehr.org/designer/" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
+          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" /><path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" /><path d="m3 3 6.586 6.586" /><circle cx="11" cy="11" r="2" /></svg></div>
+          <h3>Archetype Designer</h3>
+          <p class="info-card-kind">Werkzeug</p>
+          <p>Webbasiertes Werkzeug zur Erstellung und Verwaltung von Archetypen und Templates.</p>
+          <span class="card-link">tools.openehr.org →</span>
+        </a>
+        <a class="info-card" href="https://github.com/openEHR/archie" target="_blank" rel="noopener" style="text-decoration:none; display:block;">
+          <div class="goal-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" /><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" /></svg></div>
+          <h3>Archie</h3>
+          <p class="info-card-kind">Open Source</p>
+          <p>Open-Source-Bibliothek in Java für ADL 2 und das openEHR-Referenzmodell: Archetypen und Templates einlesen, validieren und verarbeiten.</p>
+          <span class="card-link">github.com/openEHR/archie →</span>
+        </a>
+      </div>
+      <div style="margin-top: 32px; text-align: center;">
+        <a href="https://openehr.org/build-on-openehr/directory/" class="btn btn-outline" target="_blank" rel="noopener">Alle Plattformen und Tools im openEHR-Verzeichnis</a>
+      </div>
     </div>
   </section>
 

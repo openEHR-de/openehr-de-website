@@ -809,6 +809,16 @@ p:last-child { margin-bottom: 0; }
   .content-section { padding: 48px 0; }
 }
 
+/* Small type tag under a card title (e.g. Open Source / Kommerziell / Werkzeug) */
+.info-card .info-card-kind {
+  margin: -4px 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gray-mid);
+}
+
 /* ── Members page (mitglieder.html) ─────────────────────────────
    Every entry looks the same on purpose (no logos, links or tiers),
    see the maintenance notes in mitglieder.html.                    */
