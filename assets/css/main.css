@@ -516,6 +516,21 @@ p:last-child { margin-bottom: 0; }
   font-size: 0.85rem; font-weight: 600; color: var(--blue);
 }
 
+/* Card row for five items: 3 + 2 (last row centered) on desktop */
+.card-grid-5 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+.card-grid-5 > * { flex: 0 1 calc((100% - 48px) / 3); }
+@media (max-width: 900px) {
+  .card-grid-5 > * { flex-basis: calc((100% - 24px) / 2); }
+}
+@media (max-width: 640px) {
+  .card-grid-5 > * { flex-basis: 100%; }
+}
+
 /* Card grid (2-up) */
 .card-grid-2 {
   display: grid;
