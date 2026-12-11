@@ -124,6 +124,14 @@ ul { list-style: none; }
   :hover, :hover::after { transform: none !important; }
 }
 
+/* ── Icons ─────────────────────────────────────────────────── */
+/* Inline SVG icons from Lucide (ISC license, see assets/icons/LICENSE-lucide.txt).
+   They take their size from the font-size and their color from the
+   text color of the surrounding element. */
+.icon { width: 1em; height: 1em; flex-shrink: 0; }
+.goal-icon, .feat-icon, .member-cat-icon, .card-icon, .apply-icon, .contact-option-icon { color: var(--blue); }
+.member-jump .icon { margin-right: 6px; vertical-align: -0.15em; }
+
 /* ── Typography ────────────────────────────────────────────── */
 h1, h2, h3, h4 {
   color: var(--gray-dark);
@@ -465,6 +473,7 @@ p:last-child { margin-bottom: 0; }
 }
 .getstarted-card:hover .card-icon {
   background: var(--blue);
+  color: var(--white);
   box-shadow: 0 4px 16px rgba(26,106,135,0.35);
 }
 .getstarted-card h3 {
