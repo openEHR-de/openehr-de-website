@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unsere Mitglieder – openEHR Deutschland</title>
+  <meta name="description" content="Die Mitglieder des openEHR Deutschland e.V.: Unternehmen, Krankenhäuser und Gesundheitsversorger, Organisationen und Einzelpersonen.">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo">
+    </a>
+    <nav class="site-nav">
+      <button class="nav-toggle" aria-label="Navigation öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
+        <li><a href="software-entwicklung.html">Software-Entwicklung</a></li>
+        <li><a href="mitgliedschaft.html" class="active">Mitgliedschaft</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Community</span>
+      <h1>Unsere Mitglieder</h1>
+      <p>openEHR Deutschland lebt von den Menschen und Einrichtungen, die gemeinsam offene, interoperable Gesundheitsdaten voranbringen.</p>
+    </div>
+  </section>
+
+  <!--
+    PFLEGEHINWEISE FÜR DIESE SEITE (bitte vor jeder Änderung lesen)
+
+    Die Mitgliederliste soll keine Werbeleistung des Vereins für seine Mitglieder sein.
+    Sonst könnte das Finanzamt die Mitgliedsbeiträge als Entgelt für eine Gegenleistung
+    werten (umsatzsteuerpflichtig) statt als echte Mitgliedsbeiträge. Deshalb gilt:
+
+    1. Alle Mitglieder werden gleich dargestellt: gleiches Format, gleiche Größe,
+       nur der Name (bei Einrichtungen optional der Ort). Keine Hervorhebungen.
+    2. Innerhalb jedes Bereichs streng alphabetisch sortieren.
+    3. Keine Links auf Websites von Mitgliedern, keine Werbetexte oder Beschreibungen.
+    4. Keine Beitragsstufen (Bronze, Gold, Professional …) und keine Beitragshöhe nennen.
+    5. Nur Mitglieder aufführen, die im Mitgliedsantrag der Nennung zugestimmt haben.
+       Einzelpersonen nur mit Namen, keine weiteren personenbezogenen Daten.
+
+    Eintrag hinzufügen (in die passende <ul>, alphabetisch einsortieren):
+      <li class="member-entry"><strong>Name des Mitglieds</strong><span>Ort</span></li>
+    Bei Einzelpersonen ohne <span>.
+
+    Eine leere Liste zeigt automatisch einen Hinweistext. Dafür muss die <ul> wirklich
+    leer sein, also keine Leerzeichen oder Zeilenumbrüche zwischen <ul ...> und </ul>.
+  -->
+
+  <!-- Einleitung + Sprungmarken – weiß -->
+  <section class="content-section bg-white">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Gleichberechtigt aufgeführt</span>
+        <h2>Gemeinsam für offene Standards</h2>
+        <p>Alle Mitglieder werden gleichberechtigt und in alphabetischer Reihenfolge genannt, unabhängig von Mitgliedskategorie und Beitragshöhe. Die Nennung erfolgt ausschließlich mit Einverständnis der jeweiligen Mitglieder.</p>
+      </div>
+      <nav class="member-jump" aria-label="Mitgliederbereiche">
+        <a href="#unternehmen">🏢 Unternehmen</a>
+        <a href="#gesundheitsversorger">🏥 Krankenhäuser &amp; Gesundheitsversorger</a>
+        <a href="#organisationen">🏛️ Organisationen</a>
+        <a href="#einzelpersonen">👤 Einzelpersonen</a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Unternehmen – grau-hell -->
+  <section class="content-section bg-gray-light member-group" id="unternehmen">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Mitglieder</span>
+        <h2>Unternehmen</h2>
+        <p>Unternehmen, die openEHR in ihren Produkten und Projekten einsetzen oder weiterentwickeln.</p>
+      </div>
+      <ul class="member-list"></ul>
+    </div>
+  </section>
+
+  <!-- Krankenhäuser / Gesundheitsversorger – weiß -->
+  <section class="content-section bg-white member-group" id="gesundheitsversorger">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Mitglieder</span>
+        <h2>Krankenhäuser und Gesundheitsversorger</h2>
+        <p>Einrichtungen der Gesundheitsversorgung, die auf offene, herstellerunabhängige Datenmodelle setzen.</p>
+      </div>
+      <ul class="member-list"></ul>
+    </div>
+  </section>
+
+  <!-- Organisationen – grau-hell -->
+  <section class="content-section bg-gray-light member-group" id="organisationen">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Mitglieder</span>
+        <h2>Organisationen</h2>
+        <p>Forschungs- und Bildungseinrichtungen, Behörden, Fachgesellschaften, Verbände und gemeinnützige Organisationen.</p>
+      </div>
+      <ul class="member-list"></ul>
+    </div>
+  </section>
+
+  <!-- Einzelpersonen – weiß -->
+  <section class="content-section bg-white member-group" id="einzelpersonen">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Mitglieder</span>
+        <h2>Einzelpersonen</h2>
+        <p>Fachleute aus Medizin, Pflege, Informatik und Forschung, die sich persönlich für openEHR engagieren.</p>
+      </div>
+      <ul class="member-list member-list--persons"></ul>
+    </div>
+  </section>
+
+  <!-- CTA – blau -->
+  <section class="content-section bg-blue-grad" style="text-align: center;">
+    <div class="container">
+      <h2 style="color: var(--white); margin-bottom: 16px;">Werden Sie Teil der Community</h2>
+      <p style="color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 520px; margin: 0 auto 32px;">Alle Informationen zu Kategorien, Beiträgen und zum Mitgliedsantrag finden Sie auf der Seite Mitgliedschaft.</p>
+      <a href="mitgliedschaft.html#antrag" class="btn btn-orange">Mitglied werden</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo">
+      <p class="footer-tagline">Die nationale Community für offene, interoperable elektronische Patientenakten.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
+        <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
+        <li><a href="software-entwicklung.html">Software-Entwicklung</a></li>
+        <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+        <li><a href="mitglieder.html">Mitglieder</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="https://www.openehr.org" target="_blank" rel="noopener">openEHR International</a></li>
+        <li><a href="https://ckm.openehr.org" target="_blank" rel="noopener">Clinical Knowledge Manager</a></li>
+        <li><a href="https://specifications.openehr.org" target="_blank" rel="noopener">Spezifikationen</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p>openEHR Deutschland e.V.<br>
+      <a href="mailto:info@openehr.de">info@openehr.de</a></p>
+      <p><a href="impressum.html">Impressum</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2027 openEHR Deutschland e.V.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

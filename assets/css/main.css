@@ -256,77 +256,49 @@ p:last-child { margin-bottom: 0; }
 }
 .members-section h2 { font-size: 1.75rem; }
 
-.slider-outer {
-  position: relative;
-  overflow: hidden;
-}
-.slider-outer::before,
-.slider-outer::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  width: 80px;
-  height: 100%;
-  z-index: 2;
-  pointer-events: none;
-}
-.slider-outer::before {
-  left: 0;
-  background: linear-gradient(to right, var(--white), transparent);
-}
-.slider-outer::after {
-  right: 0;
-  background: linear-gradient(to left, var(--white), transparent);
-}
+.members-section .section-header p { max-width: 620px; margin: 12px auto 0; color: var(--gray); }
 
-.slider-track {
-  display: flex;
-  gap: 32px;
-  animation: slide-left 30s linear infinite;
-  width: max-content;
+/* Home page: member category tiles (no individual names here, see mitglieder.html) */
+.member-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
-.slider-track:hover { animation-play-state: paused; }
-
-@keyframes slide-left {
-  0%   { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-.member-card {
+.member-cat {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 12px;
-  width: 160px;
-  height: 100px;
+  text-align: center;
+  min-height: 140px;
+  padding: 24px 16px;
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 16px;
-  flex-shrink: 0;
-  transition: all var(--transition);
   box-shadow: var(--shadow);
+  color: var(--gray-dark);
+  font-weight: 600;
+  line-height: 1.35;
+  transition: all var(--transition);
 }
-.member-card:hover {
+.member-cat:hover {
+  color: var(--blue);
   border-color: var(--blue);
   box-shadow: 0 4px 20px rgba(58,143,181,0.15);
   transform: translateY(-2px);
 }
-.member-card img {
-  max-height: 48px;
-  width: auto;
-  object-fit: contain;
-  filter: grayscale(40%);
-  transition: filter var(--transition);
+.member-cat-icon {
+  width: 52px; height: 52px;
+  background: var(--blue-light);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
 }
-.member-card:hover img { filter: grayscale(0%); }
-.member-card span {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--gray-mid);
-  text-align: center;
-  line-height: 1.3;
+.members-actions { text-align: center; margin-top: 36px; }
+
+@media (max-width: 900px) {
+  .member-cat-grid { grid-template-columns: 1fr 1fr; }
 }
 
 /* ── Affiliate Goals ────────────────────────────────────────── */
@@ -768,6 +740,53 @@ p:last-child { margin-bottom: 0; }
 @media (max-width: 640px) {
   .card-grid-3   { grid-template-columns: 1fr; }
   .content-section { padding: 48px 0; }
+}
+
+/* ── Members page (mitglieder.html) ─────────────────────────────
+   Every entry looks the same on purpose (no logos, links or tiers),
+   see the maintenance notes in mitglieder.html.                    */
+.member-jump { display: flex; flex-wrap: wrap; gap: 12px; }
+.member-jump a {
+  padding: 10px 18px;
+  background: var(--blue-light);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--blue-dark);
+  transition: all var(--transition);
+}
+.member-jump a:hover { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.member-group { scroll-margin-top: 72px; } /* fixed header height */
+
+.member-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+.member-list--persons { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.member-entry {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  min-height: 72px;
+  padding: 16px 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
+  border-radius: var(--radius);
+}
+.member-entry strong { color: var(--gray-dark); font-weight: 600; line-height: 1.35; }
+.member-entry span { font-size: 0.85rem; color: var(--gray-mid); }
+.member-list:empty::before {
+  content: 'Die ersten Mitglieder in diesem Bereich werden hier in Kürze aufgeführt.';
+  grid-column: 1 / -1;
+  padding: 20px 24px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--gray-mid);
+  font-style: italic;
 }
 
 /* ── Contact Form ───────────────────────────────────────────── */
