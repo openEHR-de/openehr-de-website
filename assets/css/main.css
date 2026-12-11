@@ -470,6 +470,7 @@ p:last-child { margin-bottom: 0; }
   background: linear-gradient(135deg, var(--gray-light) 0%, var(--blue-light) 100%);
   border-bottom: 1px solid var(--border);
 }
+.page-hero .hero-actions { margin-top: 28px; }
 .page-content {
   padding: 60px 0;
   max-width: 780px;
@@ -722,6 +723,35 @@ p:last-child { margin-bottom: 0; }
   background: var(--blue);
   color: var(--white);
   font-weight: 600;
+}
+
+/* Membership application box (below the pricing tabs) */
+.apply-box {
+  margin-top: 56px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 48px;
+  align-items: center;
+  scroll-margin-top: 96px; /* keep clear of the fixed header when jumped to via #antrag */
+}
+.apply-box h2 { margin-bottom: 4px; }
+.apply-cta {
+  text-align: center;
+  background: var(--blue-light);
+  border-radius: var(--radius);
+  padding: 36px 24px;
+}
+.apply-icon { font-size: 2.5rem; margin-bottom: 16px; }
+.btn-lg { padding: 18px 36px; font-size: 1.1rem; }
+.apply-note { font-size: 0.85rem; color: var(--gray); margin: 12px 0 0; }
+
+@media (max-width: 900px) {
+  .apply-box { grid-template-columns: 1fr; gap: 32px; padding: 28px 20px; }
 }
 
 @media (max-width: 640px) {
