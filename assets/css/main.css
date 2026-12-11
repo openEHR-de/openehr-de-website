@@ -68,6 +68,56 @@ ul { list-style: none; }
   padding: 0 24px;
 }
 
+/* ── Accessibility ─────────────────────────────────────────── */
+/* Skip link: hidden until focused with the keyboard */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 1000;
+  padding: 12px 20px;
+  background: var(--blue-dark);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: var(--radius);
+}
+.skip-link:focus { top: 12px; color: var(--white); }
+
+/* Visually hidden, still read by screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Visible keyboard focus everywhere (mouse clicks don't show it) */
+:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 2px; }
+.cf-field input:focus-visible,
+.cf-field select:focus-visible,
+.cf-field textarea:focus-visible,
+.newsletter-fields input:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 1px; }
+/* On dark/blue backgrounds the ring is white */
+.site-footer :focus-visible,
+.bg-blue-grad :focus-visible,
+.newsletter-section :focus-visible,
+.newsletter-section .newsletter-fields input:focus-visible { outline-color: var(--white); }
+/* Anchored sections must not end up under the fixed header */
+#inhalt, [id] { scroll-margin-top: 88px; }
+
+/* Respect "reduce motion" system setting */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  :hover, :hover::after { transform: none !important; }
+}
+
 /* ── Typography ────────────────────────────────────────────── */
 h1, h2, h3, h4 {
   color: var(--gray-dark);
@@ -783,7 +833,6 @@ p:last-child { margin-bottom: 0; }
   transition: all var(--transition);
 }
 .member-jump a:hover { background: var(--blue); border-color: var(--blue); color: var(--white); }
-.member-group { scroll-margin-top: 72px; } /* fixed header height */
 
 .member-list {
   display: grid;
@@ -959,7 +1008,7 @@ p:last-child { margin-bottom: 0; }
 /* Transparent logo has dark-gray text, so give it a white plate on the dark footer */
 .footer-logo { height: 52px; width: auto; margin-bottom: 16px; background: var(--white); padding: 8px 12px; border-radius: var(--radius); }
 .footer-tagline { font-size: 0.9rem; line-height: 1.6; color: rgba(255,255,255,0.6); }
-.site-footer h4 { color: rgba(255,255,255,0.5); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
+.site-footer h4, .site-footer .footer-heading { color: rgba(255,255,255,0.5); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
 .site-footer ul li { margin-bottom: 8px; }
 .site-footer ul a { color: rgba(255,255,255,0.75); font-size: 0.9rem; transition: color var(--transition); }
 .site-footer ul a:hover { color: var(--white); }

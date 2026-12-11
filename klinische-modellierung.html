@@ -11,20 +11,21 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-link">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo" width="562" height="155">
     </a>
     <nav class="site-nav">
-      <button class="nav-toggle" aria-label="Navigation öffnen">
+      <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="hauptnavigation">
         <span></span><span></span><span></span>
       </button>
-            <ul class="nav-list">
+            <ul class="nav-list" id="hauptnavigation">
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="ueber-uns.html">Über uns</a></li>
-        <li><a href="klinische-modellierung.html" class="active">Klinische Modellierung</a></li>
+        <li><a href="klinische-modellierung.html" class="active" aria-current="page">Klinische Modellierung</a></li>
         <li><a href="software-entwicklung.html">Software-Entwicklung</a></li>
         <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
         <li><a href="kontakt.html">Kontakt</a></li>
@@ -33,7 +34,7 @@
   </div>
 </header>
 
-<main>
+<main id="inhalt">
   <section class="page-hero">
     <div class="container">
       <span class="section-label">Modellierung</span>
@@ -53,15 +54,15 @@
       </div>
       <div class="feat-list">
         <div class="feat-item">
-          <div class="feat-icon">🧬</div>
+          <div class="feat-icon" aria-hidden="true">🧬</div>
           <div><h3>Archetypen</h3><p>Formale Modelle für klinische Konzepte (z.&nbsp;B. Blutdruck, Diagnose, Medikation)</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">📋</div>
+          <div class="feat-icon" aria-hidden="true">📋</div>
           <div><h3>Templates</h3><p>Kombinationen von Archetypen für spezifische klinische Anwendungsfälle</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🌍</div>
+          <div class="feat-icon" aria-hidden="true">🌍</div>
           <div><h3>Internationaler Standard</h3><p>Hunderte abgestimmte Modelle aus der weltweiten klinischen Community</p></div>
         </div>
       </div>
@@ -73,15 +74,15 @@
     <div class="container content-2col">
       <div class="feat-list">
         <div class="feat-item">
-          <div class="feat-icon">✅</div>
+          <div class="feat-icon" aria-hidden="true">✅</div>
           <div><h3>Fertige Archetypen</h3><p>Hunderte international abgestimmte Modelle direkt einsatzbereit</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🤝</div>
+          <div class="feat-icon" aria-hidden="true">🤝</div>
           <div><h3>Kollaborativer Review</h3><p>Gemeinsame Qualitätssicherung mit Kliniker:innen weltweit</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🚀</div>
+          <div class="feat-icon" aria-hidden="true">🚀</div>
           <div><h3>Sofort einsetzbar</h3><p>Direkt verwendbar in neuen Projekten ohne Eigenentwicklung</p></div>
         </div>
       </div>
@@ -104,17 +105,17 @@
       </div>
       <div class="card-grid-3">
         <div class="info-card">
-          <div class="goal-icon">📐</div>
+          <div class="goal-icon" aria-hidden="true">📐</div>
           <h3>Templates erstellen</h3>
           <p>Passend für den deutschen Kontext und nationale Anforderungen</p>
         </div>
         <div class="info-card">
-          <div class="goal-icon">🔧</div>
+          <div class="goal-icon" aria-hidden="true">🔧</div>
           <h3>Modelle erweitern</h3>
           <p>Internationale Archetypen um nationale Besonderheiten ergänzen</p>
         </div>
         <div class="info-card">
-          <div class="goal-icon">🌐</div>
+          <div class="goal-icon" aria-hidden="true">🌐</div>
           <h3>Zurück beitragen</h3>
           <p>Neue Modelle als Feedback in die internationale Community einbringen</p>
         </div>
@@ -129,7 +130,7 @@
         <span class="section-label">Werkzeuge</span>
         <h2>Tools für Modellierer</h2>
         <div class="info-card" style="margin-top: 24px; margin-bottom: 16px;">
-          <div class="goal-icon">✏️</div>
+          <div class="goal-icon" aria-hidden="true">✏️</div>
           <h3>Archetype Designer</h3>
           <p>Webbasierter Editor zur Erstellung und Bearbeitung von Archetypen und Templates.</p>
           <a href="https://tools.openehr.org/designer/" target="_blank" rel="noopener" class="card-link">tools.openehr.org/designer →</a>
@@ -182,11 +183,11 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-col">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo" width="562" height="155" loading="lazy">
       <p class="footer-tagline">Die nationale Community für offene, interoperable elektronische Patientenakten.</p>
     </div>
     <div class="footer-col">
-      <h4>Navigation</h4>
+      <p class="footer-heading">Navigation</p>
       <ul>
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -198,7 +199,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Links</h4>
+      <p class="footer-heading">Links</p>
       <ul>
         <li><a href="https://www.openehr.org" target="_blank" rel="noopener">openEHR International</a></li>
         <li><a href="https://ckm.openehr.org" target="_blank" rel="noopener">Clinical Knowledge Manager</a></li>
@@ -206,7 +207,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Kontakt</h4>
+      <p class="footer-heading">Kontakt</p>
       <p>openEHR Deutschland e.V.<br>
       <a href="mailto:info@openehr.de">info@openehr.de</a></p>
       <p><a href="impressum.html">Impressum</a></p>

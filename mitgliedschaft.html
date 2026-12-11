@@ -11,29 +11,30 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-link">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo" width="562" height="155">
     </a>
     <nav class="site-nav">
-      <button class="nav-toggle" aria-label="Navigation öffnen">
+      <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="hauptnavigation">
         <span></span><span></span><span></span>
       </button>
-            <ul class="nav-list">
+            <ul class="nav-list" id="hauptnavigation">
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="ueber-uns.html">Über uns</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
         <li><a href="software-entwicklung.html">Software-Entwicklung</a></li>
-        <li><a href="mitgliedschaft.html" class="active">Mitgliedschaft</a></li>
+        <li><a href="mitgliedschaft.html" class="active" aria-current="page">Mitgliedschaft</a></li>
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="inhalt">
   <section class="page-hero">
     <div class="container">
       <span class="section-label">Mitmachen</span>
@@ -60,19 +61,19 @@
       </div>
       <div class="feat-list">
         <div class="feat-item">
-          <div class="feat-icon">📐</div>
+          <div class="feat-icon" aria-hidden="true">📐</div>
           <div><h3>Spezifikationen &amp; klinische Modelle</h3><p>Weiterentwicklung der openEHR-Spezifikationen und internationalen Archetypen</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">💻</div>
+          <div class="feat-icon" aria-hidden="true">💻</div>
           <div><h3>Open-Source-Software</h3><p>Unterstützung der Open-Source-Entwicklung im openEHR-Ökosystem</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🎓</div>
+          <div class="feat-icon" aria-hidden="true">🎓</div>
           <div><h3>Bildung &amp; Fellowship</h3><p>Bildungsinitiativen wie das openEHR Fellowship Program</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">📣</div>
+          <div class="feat-icon" aria-hidden="true">📣</div>
           <div><h3>Sichtbarkeit</h3><p>Stärkung der Bekanntheit und Verbreitung von openEHR weltweit</p></div>
         </div>
       </div>
@@ -89,15 +90,15 @@
       </div>
 
       <!-- Tab-Switcher -->
-      <div class="membership-tabs">
-        <button class="mem-tab active" data-tab="individual">Einzelperson</button>
-        <button class="mem-tab" data-tab="industry">Unternehmen</button>
-		<button class="mem-tab" data-tab="healthcare">Krankenhaus / Gesundheitsversorger</button>
-        <button class="mem-tab" data-tab="orga">Organisation</button>
+      <div class="membership-tabs" role="tablist" aria-label="Mitgliedskategorie">
+        <button class="mem-tab active" data-tab="individual" role="tab" id="tab-individual" aria-controls="panel-individual" aria-selected="true" tabindex="0">Einzelperson</button>
+        <button class="mem-tab" data-tab="industry" role="tab" id="tab-industry" aria-controls="panel-industry" aria-selected="false" tabindex="-1">Unternehmen</button>
+		<button class="mem-tab" data-tab="healthcare" role="tab" id="tab-healthcare" aria-controls="panel-healthcare" aria-selected="false" tabindex="-1">Krankenhaus / Gesundheitsversorger</button>
+        <button class="mem-tab" data-tab="orga" role="tab" id="tab-orga" aria-controls="panel-orga" aria-selected="false" tabindex="-1">Organisation</button>
       </div>
 
       <!-- Individuell -->
-      <div class="mem-panel" id="panel-individual">
+      <div class="mem-panel" id="panel-individual" role="tabpanel" aria-labelledby="tab-individual" tabindex="0">
         <div class="pricing-cards">
           <div class="pricing-card">
             <h3>Individual</h3>
@@ -115,7 +116,7 @@
       </div>
 
       <!-- Industry -->
-      <div class="mem-panel" id="panel-industry" style="display:none;">
+      <div class="mem-panel" id="panel-industry" role="tabpanel" aria-labelledby="tab-industry" tabindex="0" style="display:none;">
         <table class="pricing-table">
           <thead>
             <tr>
@@ -137,7 +138,7 @@
       </div>
 	  
 	   <!-- Healthcare -->
-      <div class="mem-panel" id="panel-healthcare" style="display:none;">
+      <div class="mem-panel" id="panel-healthcare" role="tabpanel" aria-labelledby="tab-healthcare" tabindex="0" style="display:none;">
         <table class="pricing-table">
           <thead>
             <tr>
@@ -162,7 +163,7 @@
       </div>
 
       <!-- Organisation -->
-      <div class="mem-panel" id="panel-orga" style="display:none;">
+      <div class="mem-panel" id="panel-orga" role="tabpanel" aria-labelledby="tab-orga" tabindex="0" style="display:none;">
         <table class="pricing-table">
           <thead>
             <tr>
@@ -211,7 +212,7 @@
           </ol>
         </div>
         <div class="apply-cta">
-          <div class="apply-icon">📄</div>
+          <div class="apply-icon" aria-hidden="true">📄</div>
           <a href="assets/docs/openEHR_DE_Mitgliedsantrag.pdf" download class="btn btn-primary btn-lg">Mitgliedsantrag herunterladen</a>
           <p class="apply-note">PDF, 3 Seiten</p>
           <p class="apply-note">Fördermitglieder benötigen keine Mitgliedschaft bei openEHR International und können Schritt 1 überspringen.</p>
@@ -231,7 +232,7 @@
       </div>
       <div class="feat-list">
         <a class="feat-item" href="assets/docs/Satzung_Gruendungsfassung.pdf" download style="text-decoration: none; color: inherit;">
-          <div class="feat-icon">📋</div>
+          <div class="feat-icon" aria-hidden="true">📋</div>
           <div>
             <h3>Eingetragener Verein (e.V.)</h3>
             <p>Rechtlich als eingetragener Verein organisiert</p>
@@ -239,7 +240,7 @@
           </div>
         </a>
         <a class="feat-item" href="mitglieder.html" style="text-decoration: none; color: inherit;">
-          <div class="feat-icon">👥</div>
+          <div class="feat-icon" aria-hidden="true">👥</div>
           <div>
             <h3>Unsere Mitglieder</h3>
             <p>Alle Mitglieder gleichberechtigt im Überblick</p>
@@ -247,11 +248,11 @@
           </div>
         </a>
         <div class="feat-item">
-          <div class="feat-icon">🗳️</div>
+          <div class="feat-icon" aria-hidden="true">🗳️</div>
           <div><h3>Demokratische Struktur</h3><p>Mitglieder gestalten die Ausrichtung aktiv mit</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🔒</div>
+          <div class="feat-icon" aria-hidden="true">🔒</div>
           <div><h3>Unabhängige Standards</h3><p>Industrie eingebunden, aber ohne Einfluss auf Standards</p></div>
         </div>
       </div>
@@ -276,7 +277,7 @@
       <p style="color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 520px; margin: 0 auto 36px;">Bei Fragen zur richtigen Mitgliedschaftsstufe oder zum Beitrittsprozess melden Sie sich gerne.</p>
       <div class="contact-options contact-options--dark">
         <a class="contact-option contact-option--dark" href="mailto:info@openehr.de">
-          <div class="contact-option-icon">✉️</div>
+          <div class="contact-option-icon" aria-hidden="true">✉️</div>
           <div>
             <strong>Per E-Mail</strong>
             <span>info@openehr.de</span>
@@ -284,7 +285,7 @@
         </a>
         <div class="contact-option-divider contact-option-divider--dark">oder</div>
         <a class="contact-option contact-option--dark" href="https://discourse.openehr.org/c/openehr-affiliates/openehr-germany/16" target="_blank" rel="noopener">
-          <div class="contact-option-icon">💬</div>
+          <div class="contact-option-icon" aria-hidden="true">💬</div>
           <div>
             <strong>Im Discourse-Forum</strong>
             <span>openehr-de</span>
@@ -299,11 +300,11 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-col">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo" width="562" height="155" loading="lazy">
       <p class="footer-tagline">Die nationale Community für offene, interoperable elektronische Patientenakten.</p>
     </div>
     <div class="footer-col">
-      <h4>Navigation</h4>
+      <p class="footer-heading">Navigation</p>
       <ul>
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -315,7 +316,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Links</h4>
+      <p class="footer-heading">Links</p>
       <ul>
         <li><a href="https://www.openehr.org" target="_blank" rel="noopener">openEHR International</a></li>
         <li><a href="https://ckm.openehr.org" target="_blank" rel="noopener">Clinical Knowledge Manager</a></li>
@@ -323,7 +324,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Kontakt</h4>
+      <p class="footer-heading">Kontakt</p>
       <p>openEHR Deutschland e.V.<br>
       <a href="mailto:info@openehr.de">info@openehr.de</a></p>
       <p><a href="impressum.html">Impressum</a></p>
@@ -338,14 +339,30 @@
 
 <script src="assets/js/main.js"></script>
 <script>
-  document.querySelectorAll('.mem-tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      document.querySelectorAll('.mem-tab').forEach(t => t.classList.remove('active'));
-      document.querySelectorAll('.mem-panel').forEach(p => p.style.display = 'none');
-      tab.classList.add('active');
-      document.getElementById('panel-' + tab.dataset.tab).style.display = 'block';
+  // Membership tabs (WAI-ARIA tabs pattern: click, or arrow keys / Home / End)
+  (function () {
+    const tabs = Array.from(document.querySelectorAll('.mem-tab'));
+    function select(tab) {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById('panel-' + t.dataset.tab).style.display = on ? 'block' : 'none';
+      });
+    }
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', e => {
+        let next = null;
+        if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') next = tabs[0];
+        if (e.key === 'End') next = tabs[tabs.length - 1];
+        if (next) { e.preventDefault(); select(next); next.focus(); }
+      });
     });
-  });
+  })();
 </script>
 </body>
 </html>

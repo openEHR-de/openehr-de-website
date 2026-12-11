@@ -11,17 +11,18 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-link">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo" width="562" height="155">
     </a>
     <nav class="site-nav">
-      <button class="nav-toggle" aria-label="Navigation öffnen">
+      <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="hauptnavigation">
         <span></span><span></span><span></span>
       </button>
-            <ul class="nav-list">
+            <ul class="nav-list" id="hauptnavigation">
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="ueber-uns.html">Über uns</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -33,7 +34,7 @@
   </div>
 </header>
 
-<main>
+<main id="inhalt">
 
   <!-- HERO -->
   <section class="hero">
@@ -54,7 +55,7 @@
       </div>
       <div class="hero-image-wrap">
         <div class="hero-image-box">
-          <img src="assets/images/openehr.de-logo-quadratisch.png" alt="openEHR Deutschland Logo">
+          <img src="assets/images/openehr.de-logo-quadratisch.png" alt="openEHR Deutschland Logo" width="291" height="231">
         </div>
       </div>
     </div>
@@ -70,10 +71,10 @@
         <p>Unternehmen, Gesundheitsversorger, Organisationen und Einzelpersonen gestalten openEHR in Deutschland gemeinsam.</p>
       </div>
       <div class="member-cat-grid">
-        <a class="member-cat" href="mitglieder.html#unternehmen"><span class="member-cat-icon">🏢</span>Unternehmen</a>
-        <a class="member-cat" href="mitglieder.html#gesundheitsversorger"><span class="member-cat-icon">🏥</span>Krankenhäuser &amp; Gesundheitsversorger</a>
-        <a class="member-cat" href="mitglieder.html#organisationen"><span class="member-cat-icon">🏛️</span>Organisationen</a>
-        <a class="member-cat" href="mitglieder.html#einzelpersonen"><span class="member-cat-icon">👤</span>Einzelpersonen</a>
+        <a class="member-cat" href="mitglieder.html#unternehmen"><span class="member-cat-icon" aria-hidden="true">🏢</span>Unternehmen</a>
+        <a class="member-cat" href="mitglieder.html#gesundheitsversorger"><span class="member-cat-icon" aria-hidden="true">🏥</span>Krankenhäuser &amp; Gesundheitsversorger</a>
+        <a class="member-cat" href="mitglieder.html#organisationen"><span class="member-cat-icon" aria-hidden="true">🏛️</span>Organisationen</a>
+        <a class="member-cat" href="mitglieder.html#einzelpersonen"><span class="member-cat-icon" aria-hidden="true">👤</span>Einzelpersonen</a>
       </div>
       <div class="members-actions">
         <a href="mitglieder.html" class="btn btn-primary">Alle Mitglieder ansehen</a>
@@ -96,32 +97,32 @@
       </div>
       <div class="goals-grid">
         <div class="goal-card">
-          <div class="goal-icon">🧬</div>
+          <div class="goal-icon" aria-hidden="true">🧬</div>
           <h3>Klinische Modellierung</h3>
           <p>Nationale und internationale Arbeitsgruppen für nachhaltige Modellierung von Gesundheitsdaten.</p>
         </div>
         <div class="goal-card">
-          <div class="goal-icon">🤝</div>
+          <div class="goal-icon" aria-hidden="true">🤝</div>
           <h3>Community Building</h3>
           <p>Pflege einer aktiven, deutschsprachigen Community rund um openEHR.</p>
         </div>
         <div class="goal-card">
-          <div class="goal-icon">🌍</div>
+          <div class="goal-icon" aria-hidden="true">🌍</div>
           <h3>Internationale Vernetzung</h3>
           <p>Zusammenarbeit mit internationalen Partnern mit ähnlicher Infrastruktur und gemeinsamen Zielen.</p>
         </div>
         <div class="goal-card">
-          <div class="goal-icon">📚</div>
+          <div class="goal-icon" aria-hidden="true">📚</div>
           <h3>Bildung &amp; Events</h3>
           <p>Organisation von nationalen Events, Meetups und Bildungsformaten rund um openEHR.</p>
         </div>
         <div class="goal-card">
-          <div class="goal-icon">🔬</div>
+          <div class="goal-icon" aria-hidden="true">🔬</div>
           <h3>Forschung &amp; Daten</h3>
           <p>Unterstützung von Studien und Datenföderationen auf Basis offener Standards.</p>
         </div>
         <div class="goal-card">
-          <div class="goal-icon">📡</div>
+          <div class="goal-icon" aria-hidden="true">📡</div>
           <h3>Verbreitung fördern</h3>
           <p>Einsatz und Bekanntheit von openEHR im deutschen Gesundheitswesen aktiv vorantreiben.</p>
         </div>
@@ -177,11 +178,14 @@
         <h2>Vernetzt mit openEHR Deutschland</h2>
         <p>Bleiben Sie auf dem Laufenden – Veranstaltungen, Community-Neuigkeiten und Updates direkt in Ihr Postfach.</p>
       </div>
-      <form class="newsletter-form" id="newsletterForm" novalidate>
+      <form class="newsletter-form" id="newsletterForm">
         <div class="newsletter-fields">
-          <input type="text" id="nl-first" placeholder="Vorname" required>
-          <input type="text" id="nl-last" placeholder="Nachname" required>
-          <input type="email" id="nl-email" placeholder="E-Mail-Adresse" required>
+          <label class="sr-only" for="nl-first">Vorname</label>
+          <input type="text" id="nl-first" placeholder="Vorname" autocomplete="given-name" required>
+          <label class="sr-only" for="nl-last">Nachname</label>
+          <input type="text" id="nl-last" placeholder="Nachname" autocomplete="family-name" required>
+          <label class="sr-only" for="nl-email">E-Mail-Adresse</label>
+          <input type="email" id="nl-email" placeholder="E-Mail-Adresse" autocomplete="email" required>
         </div>
         <button type="submit" class="btn btn-primary">Abonnieren</button>
         <p class="newsletter-hint">Klick öffnet Ihre E-Mail-App – wir bestätigen Ihre Aufnahme.</p>
@@ -194,11 +198,11 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-col">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo" width="562" height="155" loading="lazy">
       <p class="footer-tagline">Die nationale Community für offene, interoperable elektronische Patientenakten.</p>
     </div>
     <div class="footer-col">
-      <h4>Navigation</h4>
+      <p class="footer-heading">Navigation</p>
       <ul>
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -210,7 +214,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Links</h4>
+      <p class="footer-heading">Links</p>
       <ul>
         <li><a href="https://www.openehr.org" target="_blank" rel="noopener">openEHR International</a></li>
         <li><a href="https://ckm.openehr.org" target="_blank" rel="noopener">Clinical Knowledge Manager</a></li>
@@ -218,7 +222,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Kontakt</h4>
+      <p class="footer-heading">Kontakt</p>
       <p>openEHR Deutschland e.V.<br>
       <a href="mailto:info@openehr.de">info@openehr.de</a></p>
       <p><a href="impressum.html">Impressum</a></p>

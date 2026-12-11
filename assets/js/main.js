@@ -3,17 +3,28 @@ document.addEventListener('DOMContentLoaded', function () {
   const toggle = document.querySelector('.nav-toggle');
   const navList = document.querySelector('.nav-list');
 
-  if (toggle && navList) {
-    toggle.addEventListener('click', function () {
-      navList.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', navList.classList.contains('open'));
-    });
+  function setOpen(open) {
+    navList.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Navigation schließen' : 'Navigation öffnen');
   }
 
-  // Close nav on link click (mobile)
-  document.querySelectorAll('.nav-list a').forEach(function (link) {
-    link.addEventListener('click', function () {
-      navList.classList.remove('open');
+  if (toggle && navList) {
+    toggle.addEventListener('click', function () {
+      setOpen(!navList.classList.contains('open'));
     });
-  });
+
+    // Close on link click (mobile)
+    navList.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () { setOpen(false); });
+    });
+
+    // Close with Escape and return focus to the toggle
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navList.classList.contains('open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  }
 });

@@ -11,17 +11,18 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-link">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo" width="562" height="155">
     </a>
     <nav class="site-nav">
-      <button class="nav-toggle" aria-label="Navigation öffnen">
+      <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="hauptnavigation">
         <span></span><span></span><span></span>
       </button>
-            <ul class="nav-list">
+            <ul class="nav-list" id="hauptnavigation">
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="ueber-uns.html" class="active">Über uns</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -33,7 +34,7 @@
   </div>
 </header>
 
-<main>
+<main id="inhalt">
   <section class="page-hero">
     <div class="container">
       <span class="section-label">Über uns</span>
@@ -46,7 +47,7 @@
     PFLEGEHINWEISE
     - Reihenfolge: alphabetisch nach Nachname (wie im Impressum).
     - Foto: quadratisches Bild nach assets/images/vorstand/ legen und das
-      <div class="board-avatar">…</div> durch
+      <div class="board-avatar" aria-hidden="true">…</div> durch
       <img class="board-photo" src="assets/images/vorstand/DATEI.jpg" alt="Foto von NAME">
       ersetzen. Fotos und Texte nur mit Einverständnis der jeweiligen Person.
     - Ändert sich die Besetzung des Vorstands, auch impressum.html anpassen.
@@ -62,7 +63,7 @@
       </div>
       <div class="board-grid">
         <article class="board-card">
-          <img class="board-photo" src="assets/images/vorstand/fuhrmann.jpg" alt="Foto von Dr. Lars Fuhrmann">
+          <img class="board-photo" src="assets/images/vorstand/fuhrmann.jpg" alt="Foto von Dr. Lars Fuhrmann" width="400" height="400">
           <h3>Dr. Lars Fuhrmann</h3>
           <span class="board-role">Vorstandsmitglied</span>
           <span class="board-term">Amtszeit 09/2026 – 09/2028</span>
@@ -72,7 +73,7 @@
           </div>
         </article>
         <article class="board-card">
-          <img class="board-photo" src="assets/images/vorstand/garde.jpg" alt="Foto von Dr. Sebastian Garde">
+          <img class="board-photo" src="assets/images/vorstand/garde.jpg" alt="Foto von Dr. Sebastian Garde" width="400" height="400">
           <h3>Dr. Sebastian Garde</h3>
           <span class="board-role">Vorstandsmitglied</span>
           <span class="board-term">Amtszeit 09/2026 – 09/2028</span>
@@ -83,7 +84,7 @@
           </div>
         </article>
         <article class="board-card">
-          <img class="board-photo" src="assets/images/vorstand/schmidt.jpg" alt="Foto von Johannes Schmidt">
+          <img class="board-photo" src="assets/images/vorstand/schmidt.jpg" alt="Foto von Johannes Schmidt" width="400" height="400">
           <h3>Johannes Schmidt</h3>
           <span class="board-role">Vorstandsmitglied</span>
           <span class="board-term">Amtszeit 09/2026 – 09/2028</span>
@@ -110,11 +111,11 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-col">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo" width="562" height="155" loading="lazy">
       <p class="footer-tagline">Die nationale Community für offene, interoperable elektronische Patientenakten.</p>
     </div>
     <div class="footer-col">
-      <h4>Navigation</h4>
+      <p class="footer-heading">Navigation</p>
       <ul>
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -126,7 +127,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Links</h4>
+      <p class="footer-heading">Links</p>
       <ul>
         <li><a href="https://www.openehr.org" target="_blank" rel="noopener">openEHR International</a></li>
         <li><a href="https://ckm.openehr.org" target="_blank" rel="noopener">Clinical Knowledge Manager</a></li>
@@ -134,7 +135,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Kontakt</h4>
+      <p class="footer-heading">Kontakt</p>
       <p>openEHR Deutschland e.V.<br>
       <a href="mailto:info@openehr.de">info@openehr.de</a></p>
         <p><a href="impressum.html">Impressum</a></p>

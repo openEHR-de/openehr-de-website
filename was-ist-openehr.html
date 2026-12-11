@@ -11,18 +11,19 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-link">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="site-logo" width="562" height="155">
     </a>
     <nav class="site-nav">
-      <button class="nav-toggle" aria-label="Navigation öffnen">
+      <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="hauptnavigation">
         <span></span><span></span><span></span>
       </button>
-            <ul class="nav-list">
-        <li><a href="was-ist-openehr.html" class="active">Was ist openEHR?</a></li>
+            <ul class="nav-list" id="hauptnavigation">
+        <li><a href="was-ist-openehr.html" class="active" aria-current="page">Was ist openEHR?</a></li>
         <li><a href="ueber-uns.html">Über uns</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
         <li><a href="software-entwicklung.html">Software-Entwicklung</a></li>
@@ -33,7 +34,7 @@
   </div>
 </header>
 
-<main>
+<main id="inhalt">
   <section class="page-hero">
     <div class="container">
       <span class="section-label">Grundlagen</span>
@@ -53,15 +54,15 @@
       </div>
       <div class="feat-list">
         <div class="feat-item">
-          <div class="feat-icon">🚫</div>
+          <div class="feat-icon" aria-hidden="true">🚫</div>
           <div><h3>Keine Datensilos</h3><p>Lebenslange, patientenzentrierte, gemeinsam genutzte Akte statt isolierter Systeme</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">✂️</div>
+          <div class="feat-icon" aria-hidden="true">✂️</div>
           <div><h3>Klare Trennung</h3><p>Klinische Inhalte und technische Infrastruktur sind sauber voneinander getrennt</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🔮</div>
+          <div class="feat-icon" aria-hidden="true">🔮</div>
           <div><h3>Zukunftssichere Daten</h3><p>Unterstützung für klinische Prozesse, Forschung und KI-Anwendungen</p></div>
         </div>
       </div>
@@ -76,11 +77,11 @@
         <h2>Von der Foundation zur internationalen SDO</h2>
         <div class="feat-list" style="margin-top: 24px;">
           <div class="feat-item">
-            <div class="feat-icon" style="font-size:1rem; font-weight:700; color:var(--blue);">2003</div>
+            <div class="feat-icon" aria-hidden="true" style="font-size:1rem; font-weight:700; color:var(--blue);">2003</div>
             <div><h3>Gründung</h3><p>Gründung der openEHR Foundation</p></div>
           </div>
           <div class="feat-item">
-            <div class="feat-icon" style="font-size:1rem; font-weight:700; color:var(--blue);">2019</div>
+            <div class="feat-icon" aria-hidden="true" style="font-size:1rem; font-weight:700; color:var(--blue);">2019</div>
             <div><h3>openEHR International</h3><p>Umwandlung in eine Community Interest Company (CIC)</p></div>
           </div>
         </div>
@@ -121,31 +122,31 @@
       </div>
       <div class="card-grid-5">
         <div class="info-card">
-          <div class="goal-icon">🧬</div>
+          <div class="goal-icon" aria-hidden="true">🧬</div>
           <h3>Clinical Program</h3>
           <p>Entwickelt und veröffentlicht klinische Inhalte wie Archetypen, Templates und Terminologie-Subsets – frei verfügbar im <a href="https://ckm.openehr.org/ckm/" target="_blank" rel="noopener">Clinical Knowledge Manager</a>. Geleitet vom Clinical Program Board (CPB).</p>
           <a href="https://openehr.org/clinical-program-board/" target="_blank" rel="noopener" class="card-link">Zum Programm →</a>
         </div>
         <div class="info-card">
-          <div class="goal-icon">📄</div>
+          <div class="goal-icon" aria-hidden="true">📄</div>
           <h3>Specifications Program</h3>
           <p>Entwickelt und pflegt die <a href="https://specifications.openehr.org" target="_blank" rel="noopener">openEHR-Spezifikationen</a> und ihre maschinenlesbaren Formen – offen und frei nutzbar. Geleitet vom Specifications Editorial Committee (SEC).</p>
           <a href="https://openehr.org/specification-program/" target="_blank" rel="noopener" class="card-link">Zum Programm →</a>
         </div>
         <div class="info-card">
-          <div class="goal-icon">🎓</div>
+          <div class="goal-icon" aria-hidden="true">🎓</div>
           <h3>Education Program</h3>
           <p>Pflegt den openEHR Body of Knowledge, erkennt openEHR-Lehrende an, erstellt Lehrmaterial und betreut den openEHR Campus. Geleitet vom Education Program Board (EPB).</p>
           <a href="https://openehr.org/education-program/" target="_blank" rel="noopener" class="card-link">Zum Programm →</a>
         </div>
         <div class="info-card">
-          <div class="goal-icon">⚙️</div>
+          <div class="goal-icon" aria-hidden="true">⚙️</div>
           <h3>Software Program</h3>
           <p>Entwickelt Open-Source-Plattformkomponenten und Werkzeuge auf Basis der Spezifikationen und beteiligt sich an Connectathons und Implementierungstests. Geleitet vom Software Program Board (SPB).</p>
           <a href="https://openehr.org/software-program/" target="_blank" rel="noopener" class="card-link">Zum Programm →</a>
         </div>
         <div class="info-card">
-          <div class="goal-icon">🌱</div>
+          <div class="goal-icon" aria-hidden="true">🌱</div>
           <h3>Fellowship Program</h3>
           <p>Ein Jahr betreute Projektarbeit für alle, die ihre openEHR-Expertise ausbauen möchten. Jeder Fellow setzt ein eigenes Projekt für die Community um.</p>
           <a href="https://openehr.org/fellowship-program/" target="_blank" rel="noopener" class="card-link">Zum Programm →</a>
@@ -168,15 +169,15 @@
       </div>
       <div class="feat-list">
         <div class="feat-item">
-          <div class="feat-icon">🏥</div>
+          <div class="feat-icon" aria-hidden="true">🏥</div>
           <div><h3>Medizininformatik-Initiative</h3><p>MII nutzt openEHR als Grundlage für föderierte Forschungsdaten</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🔬</div>
+          <div class="feat-icon" aria-hidden="true">🔬</div>
           <div><h3>HiGHmed</h3><p>Eines der größten openEHR-basierten Konsortien in Deutschland</p></div>
         </div>
         <div class="feat-item">
-          <div class="feat-icon">🇩🇪</div>
+          <div class="feat-icon" aria-hidden="true">🇩🇪</div>
           <div><h3>openEHR Deutschland e.V.</h3><p>Nationale Anlaufstelle, Community und Interessenvertretung</p></div>
         </div>
       </div>
@@ -188,11 +189,11 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-col">
-      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo">
+      <img src="assets/images/openehr.de-logo-zugeschnitten.png" alt="openEHR Deutschland" class="footer-logo" width="562" height="155" loading="lazy">
       <p class="footer-tagline">Die nationale Community für offene, interoperable elektronische Patientenakten.</p>
     </div>
     <div class="footer-col">
-      <h4>Navigation</h4>
+      <p class="footer-heading">Navigation</p>
       <ul>
         <li><a href="was-ist-openehr.html">Was ist openEHR?</a></li>
         <li><a href="klinische-modellierung.html">Klinische Modellierung</a></li>
@@ -204,7 +205,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Links</h4>
+      <p class="footer-heading">Links</p>
       <ul>
         <li><a href="https://www.openehr.org" target="_blank" rel="noopener">openEHR International</a></li>
         <li><a href="https://ckm.openehr.org" target="_blank" rel="noopener">Clinical Knowledge Manager</a></li>
@@ -212,7 +213,7 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Kontakt</h4>
+      <p class="footer-heading">Kontakt</p>
       <p>openEHR Deutschland e.V.<br>
       <a href="mailto:info@openehr.de">info@openehr.de</a></p>
       <p><a href="impressum.html">Impressum</a></p>
